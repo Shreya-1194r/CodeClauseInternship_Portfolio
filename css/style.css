@@ -1,0 +1,409 @@
+/* fonts */
+@font-face{
+    font-family:"Merriweather-black";
+    src:url(../fonts/Merriweather-Black.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-blackitalic";
+    src:url(../fonts/Merriweather-BlackItalic.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-bold";
+    src:url(../fonts/Merriweather-Bold.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-bolditalic";
+    src:url(../fonts/Merriweather-BoldItalic.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-italic";
+    src:url(../fonts/Merriweather-Italic.ttf)
+
+}
+
+@font-face{
+    font-family:"Merriweather-light";
+    src:url(../fonts/Merriweather-Light.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-lightitalic";
+    src:url(../fonts/Merriweather-LightItalic.ttf)
+}
+
+@font-face{
+    font-family:"Merriweather-regular";
+    src:url(../fonts/Merriweather-Regular.ttf)
+}
+@font-face{
+    font-family:"PlayfairDisplay-Italic";
+    src:url(../fonts/PlayfairDisplay-Italic.ttf)
+}
+
+@font-face{
+    font-family:"PlayfairDisplay-Regular";
+    src:url(../fonts/PlayfairDisplay-Regular.ttf)
+}
+
+@font-face{
+    font-family:"GreatVibes-Regular";
+    src:url(../fonts/GreatVibes-Regular.ttf)
+}
+
+@font-face{
+    font-family:"LibertinusSans-Bold";
+    src:url(../fonts/LibertinusSans-Bold.ttf)
+}
+
+@font-face{
+    font-family:"LibertinusSans-Regular";
+    src:url(../fonts/LibertinusSans-Regular.ttf)
+}
+
+@font-face{
+    font-family:"LibertinusSans-Italic";
+    src:url(../fonts/LibertinusSans-Italic.ttf)
+}
+:root{
+
+    --primary:#0F444C;
+    --secondary:#5E8D83;
+    --ternary:	#D9D9D9;
+    --white:#FFFFFF;
+    --button_color:#D2E1CC;
+    --dark_green:#114538;
+}
+
+::-webkit-scrollbar {
+    display: none;
+  }
+
+
+body{
+
+    margin: 0;
+    padding: 0;
+}
+
+/*
+header{
+    width: 84%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.20), rgba(0, 0, 0, 0.20)), url(/media/Digital\ Information\ Flow\ 1.jpg);
+
+    background-size:cover;
+    background-position:center;
+    padding: 10px 8%;
+    position: relative;
+    
+}
+*/    
+
+ /* header .Header_content_1 h1{
+    color:whitesmoke;
+    position: absolute;
+    top:30%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%) ;
+    font-size: 3rem;
+}
+*/
+header .Header_content_1 h1{
+    color:whitesmoke;
+    text-align: center;
+    margin-top: 14rem;
+    font-size: 3.5rem;
+    font-family:"Merriweather-bold";
+
+}
+
+.container {
+    width:100%;
+    padding:0 0px;
+    margin:0 auto;
+}
+/*Reset */
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+@media (min-width:576px){
+    .container{
+        max-width: 540px;
+    }
+}
+
+@media (min-width:768px){
+    .container{
+        max-width: 720px;
+    }
+}
+@media (min-width:992px){
+    .container{
+        max-width: 960px;
+    }
+}
+
+@media (min-width:1200px){
+    .container{
+        max-width: 1152px;
+    }
+}
+
+body{
+    -webkit-font-smoothing:antialiased;
+}    
+
+
+header.topbar{
+    background: var(--primary);
+    color:var(--white);
+    font-family:"Merriweather-bold";
+    z-index:1000;
+}
+header.topbar .icons >div {
+    padding:1rem;
+    margin-left: 0.5px;
+    margin-top: 1rem;
+}
+
+header.topbar .container {
+    display:flex;
+    justify-content:space-between;
+    align-self: center;
+    width: 100%;
+    height: 5.5rem;   
+
+}
+header.topbar .container  .icons {
+    display:flex;
+    padding:1.5px;
+}
+
+header.topbar .container  .icons  >div img{
+    margin-right:0rem;
+    margin-bottom:0rem;
+    width:38%;
+    
+}
+header.topbar .container  .auth img{
+    margin-left:0rem;
+    width:20%;
+    margin-bottom:0rem;
+    
+}
+.mainpg{
+    
+    background-image: linear-gradient(rgba(0,0,0,0.20), rgba(0, 0, 0, 0.20)), url(/media/banner_1.png);
+    background-size:cover;
+    background-position:center;
+    padding: 10px 8%;
+    position: relative;
+    height:100vh;
+    
+}
+.mainpg h1{
+    color:var(--ternary);
+    text-align: center;
+    margin-top: 12rem;
+    font-size: 3rem;
+    font-family: "Merriweather-Bold";
+
+}
+    
+.flex{
+    display:flex;
+}
+.justify-between{
+    justify-content:space-between;
+}
+.items-center{
+    align-items:center;
+}
+.justify-center{
+    justify-content:center;
+}
+.content-center{
+    align-content: center;
+}
+
+section {
+    background-color: var(--primary);
+    text-align: center;
+    justify-content: center;
+    align-items:center;
+    color:var(--ternary);
+    height:100.5vh;
+}
+
+
+
+.section-heading{
+    font-family:"Merriweather-bold";
+    text-align:center;
+    position:relative;
+    padding-top:3rem;
+    margin-bottom:3rem;
+    color:var(--ternary);
+    padding:2rem;
+    font-size:2.5rem;
+
+}
+
+section.about .about-me p{
+    font-size:1.3rem;
+    line-height:1.7;
+    text-align: justify;
+    margin-left:2rem;
+    margin-right:2rem;
+    padding-top: 2px;
+    padding-bottom:100px;
+    font-family:"PlayfairDisplay-Regular";
+}
+
+.btn{
+    padding:0.75rem 0.75rem;
+    border-radius:4px;
+    line-height:0.8;
+    font-size:1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border:1px solid transparent;
+    font-family:"PlayfairDisplay-Regular";
+    margin-left:2rem;
+    width:10rem;
+
+
+}
+
+.btn-green{
+    background:#D2E1CC;
+    color:var(--dark_green);
+}
+.btn-green:hover{
+    background:var(--dark_green);
+    color:var(--ternary);
+}
+
+.btn-darkgreen{
+    background:var(--dark_green);
+    color:var(--button_color);
+    border-radius:4px;
+    cursor:pointer;
+    font-size:1.3rem;
+    transition:all .3s ease;
+    outline:none;
+    border-color: var(--dark_green);
+}
+.btn-darkgreen:hover{
+    background:var(--ternary);
+    color:var(--dark_green);
+}
+
+section.about .about-me .bt{
+    margin-left: 2rem;
+    margin-right:2rem;
+}
+
+.flex-1{
+    flex:1;
+}
+
+section.Proje{
+    height:183vh;
+    background-color: #5E8D83;
+}
+
+section.Proje h1{
+    color:#114538;
+}
+
+section.Proje .proj-rr .pho img{
+    margin-top:-2rem;
+    width:45.3%;
+    height:152vh;
+} 
+
+section.Proje .proj-rr .tex h3{
+    color:var(--primary);
+    margin-top:8rem;
+    padding-bottom: 3rem;
+    font-size:2rem;
+}
+
+section.Proje .proj-rr .tex p{
+    line-height: 2rem;
+    text-align: justify;
+    font-size:1.28rem;
+}
+section.Proje .proj-rr .tex button{
+    margin-top:3.5rem;
+    width:30%;
+}
+
+.contact-form form{
+    max-width:50em;
+    margin:1rem auto;
+    text-align:center;
+    margin-bottom:3em;
+}
+
+.contact-form form .input-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.contact-form form .input-box input,
+.contact-form form textarea{
+    width:100%;
+    padding:1.5em;
+    font-size:18px;
+    color:var(--white);
+    background:var(--secondary);
+    border: #725959 radius 0.8rem;
+    margin:1rem 0;
+    resize:none;
+}
+
+   
+
+.contact-form{
+    height:180vh;
+    background: var(--ternary);
+}
+
+.contact-form h1{
+    color:var(--dark_green);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--dark_green); 
+    
+}
+
+footer.copyright{
+    padding:1rem 0;
+    background:#114538;
+    color:var(--ternary);
+    text-align:center;
+    font-size:1rem;
+}
+
+footer.copyright a{
+    color:var(--lyellow);
+    text-decoration: none;
+}
+
+footer.copyright div{
+    margin-left:2rem;
+}
+
